@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cuphead",
+  "compatibility_date": "2026-01-01",
+  "build": {
+    "command": "rm -rf dist && mkdir -p dist && cp -r index.html Build TemplateData dist/"
+  },
+  "assets": {
+    "directory": "./dist"
+  }
+}
